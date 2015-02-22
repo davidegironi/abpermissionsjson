@@ -1,0 +1,139 @@
+{
+  "Applications": [
+    {
+      "Name": "Test_App3",
+      "Modules": [
+        {
+          "Name": "Test_A3Module1",
+          "Permissions": [
+            {
+              "Name": "Test_A3M1Perm1",
+              "Users": [
+                {
+                  "Username": "Test_User1"
+                },
+                {
+                  "Username": "Test_User2"
+                }
+              ]
+            },
+            {
+              "Name": "Test_A3M1Perm2",
+              "Users": [
+                {
+                  "Username": "Test_User1"
+                }
+              ]
+            },
+            {
+              "Name": "Test_A3M1Perm3",
+              "Users": []
+            }
+          ]
+        },
+        {
+          "Name": "Test_A3Module2",
+          "Permissions": [
+            {
+              "Name": "Test_A3M2Perm1",
+              "Users": [
+                {
+                  "Username": "Test_User1"
+                },
+                {
+                  "Username": "Test_User2"
+                },
+                {
+                  "Username": "Test_User3"
+                }
+              ]
+            },
+            {
+              "Name": "Test_A3M2Perm2",
+              "Users": [
+                {
+                  "Username": "Test_User2"
+                }
+              ]
+            },
+            {
+              "Name": "Test_A3M2Perm3",
+              "Users": [
+                {
+                  "Username": "Test_User1"
+                },
+                {
+                  "Username": "Test_User3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Name": "Test_A3Module3",
+		  "Permissions": [
+            {
+              "Name": "Test_A3M3Perm1",
+              "Users": [
+                {
+                  "Username": "*"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Test_App4",
+      "Modules": [
+        {
+          "Name": "Test_A4Module1",
+          "Permissions": [
+            {
+              "Name": "Test_A4M1Perm1",
+              "Users": [
+                {
+                  "Username": "Test_User1"
+                },
+                {
+                  "Username": "Test_User2"
+                },
+                {
+                  "Username": "Test_User3"
+                },
+                {
+                  "Username": "Test_User4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Name": "Test_A4Module2",
+          "Permissions": [
+            {
+              "Name": "Test_A4M2Perm1",
+              "Users": [
+                {
+                  "Username": "*"
+                }
+              ]
+            },
+            {
+              "Name": "Test_A4M2Perm2",
+              "Users": [
+                {
+                  "Username": "Test_User1"
+                },
+                {
+                  "Username": "Test_User2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
