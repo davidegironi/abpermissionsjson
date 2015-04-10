@@ -1,6 +1,8 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio 2012
+# Visual Studio 2013
+VisualStudioVersion = 12.0.31101.0
+MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABPermissionsJSONManager", "ABPermissionsJSONManager\ABPermissionsJSONManager.csproj", "{A3BB752F-4CC2-491A-9715-988D4DD9674A}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABPermissionsJSON", "ABPermissionsJSON\ABPermissionsJSON.csproj", "{070FE796-5E14-48F1-8C15-CD0F39313668}"
