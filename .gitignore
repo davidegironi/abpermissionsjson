@@ -197,3 +197,6 @@ _DevTools/TestResult.xml
 
 # App.config
 App.*.config
+
+# Other
+PermissionsJSON.Debug.json
