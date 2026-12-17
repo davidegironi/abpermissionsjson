@@ -3,6 +3,12 @@
     <TargetFramework>net8.0</TargetFramework>
     <OutputType>Library</OutputType>
     <RootNamespace>AB.Permissions</RootNamespace>
+    <AssemblyTitle>ABPermissionsJSON</AssemblyTitle>
+    <Company>AvioBrain</Company>
+    <Product>ABPermissionsJSON</Product>
+    <Copyright>Copyright %28c%29 AvioBrain 2013</Copyright>
+    <AssemblyVersion>1.0.27928.45</AssemblyVersion>
+    <FileVersion>1.0.27928.45</FileVersion>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="ABUtilsCrypto">
