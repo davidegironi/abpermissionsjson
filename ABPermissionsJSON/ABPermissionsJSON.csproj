@@ -8,8 +8,6 @@
     <Reference Include="ABUtilsCrypto">
       <HintPath>..\packages\Ext\ABUtilsCrypto\ABUtilsCrypto.dll</HintPath>
     </Reference>
-    <Reference Include="System.Data.DataSetExtensions" />
-    <Reference Include="Microsoft.CSharp" />
-    <PackageReference Include="Newtonsoft.Json" Version="12.0.3" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
   </ItemGroup>
 </Project>
