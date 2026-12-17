@@ -1,7 +1,7 @@
 About
 ===
 
-**ABPermissionsJSON** provides tools to define, import, and manage application permissions keeping the base in JSON.
+**ABPermissionsJSON** provides tools to define, manage, and check application permissions stored in JSON files.
 
 ## Development
 
