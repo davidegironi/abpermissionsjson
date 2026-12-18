@@ -4,9 +4,9 @@ $solutionName = "ABPermissionsJSON"
 
 #set version
 $versionMajor = "1"
-$versionMinor = "0"
+$versionMinor = "1"
 $versionBuild = GetVersionBuild
-$versionRevision = "45"
+$versionRevision = "0"
 #build version number
 $assemblyVersion = GetVersion $versionMajor $versionMinor $versionBuild $versionRevision
 $fileVersion = $assemblyVersion
@@ -47,6 +47,12 @@ $builds = @(
 		ReleaseSrcCmd = @();
 		#commands to run before packaging of the release source
 		ReleaseBinCmd = @(
+			@{
+				Cmd = ".\packagesupdate-aviobrain.bat"
+			},
+			@{
+				Cmd = ".\license-generatethirdparty.bat"
+			},
 			@{
 				Cmd = ".\copylicense.bat"
 			}

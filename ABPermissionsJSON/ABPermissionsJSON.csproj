@@ -1,19 +1,52 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
-    <OutputType>Library</OutputType>
+    <TargetFrameworks>net472;netcoreapp3.1;net8.0</TargetFrameworks>
     <RootNamespace>AB.Permissions</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <Version>
+    </Version>
+    <AssemblyVersion>
+    </AssemblyVersion>
+    <FileVersion>
+    </FileVersion>
+    <PackageVersion>
+    </PackageVersion>
     <AssemblyTitle>ABPermissionsJSON</AssemblyTitle>
+    <Title>Permissions JSON library</Title>
+    <Product>Permissions JSON library</Product>
+    <Description>Permission helper library over JSON</Description>
+    <Authors>Davide Gironi</Authors>
     <Company>AvioBrain</Company>
-    <Product>ABPermissionsJSON</Product>
-    <Copyright>Copyright %28c%29 AvioBrain 2013</Copyright>
-    <AssemblyVersion>1.0.27928.45</AssemblyVersion>
-    <FileVersion>1.0.27928.45</FileVersion>
+    <Copyright>Copyright (c) Davide Gironi, 2015</Copyright>
+    <RepositoryUrl>https://github.com/davidegironi/abpermissionsjson</RepositoryUrl>
+    <PackageId>AvioBrain.PermissionsJSON</PackageId>
+    <PackageTags>utilities, helpers, permissions</PackageTags>
+    <PackageProjectUrl>https://github.com/davidegironi/abpermissionsjson</PackageProjectUrl>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageIcon>ico_pjmlib.png</PackageIcon>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryType>git</RepositoryType>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="ABUtilsCrypto">
-      <HintPath>..\packages\Ext\ABUtilsCrypto\ABUtilsCrypto.dll</HintPath>
-    </Reference>
+    <None Include="..\License\LICENSE">
+      <Pack>True</Pack>
+      <PackagePath>
+      </PackagePath>
+    </None>
+    <None Include="..\README.md" Link="README.md">
+      <Pack>True</Pack>
+      <PackagePath>
+      </PackagePath>
+    </None>
+    <None Include="Resources\Images\ico_pjmlib.png">
+      <Pack>True</Pack>
+      <PackagePath>
+      </PackagePath>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="AvioBrain.UtilsCrypto" Version="1.1.32417.1" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
   </ItemGroup>
 </Project>
