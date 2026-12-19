@@ -19,11 +19,11 @@ Projects scanned: 2. Package/version entries: 155.
 | AvioBrain.LoggerSQLEntityUI | 1.2.32305.3 | Transitive | net472, net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | AvioBrain.PermissionsClient | 1.3.32306.1 | Transitive | net472, net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | AvioBrain.SettingsClient | 1.2.32306.1 | Transitive | net472, net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UIGHF | 1.3.32309.1 | Direct | net472, net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UserLoginFaker | 1.3.32417.1 | Direct | net472, net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UserLoginInterface | 1.3.32417.1 | Transitive | net472, net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UtilsCrypto | 1.1.32417.1 | Direct, Transitive | net472, net8.0, net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSON.csproj, ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UtilsData | 1.1.32417.1 | Direct | net472, net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UIGHF | 1.3.32418.1 | Direct | net472, net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UserLoginFaker | 1.3.32418.1 | Direct | net472, net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UserLoginInterface | 1.3.32418.1 | Transitive | net472, net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UtilsCrypto | 1.1.32418.1 | Direct, Transitive | net472, net8.0, net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSON.csproj, ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UtilsData | 1.1.32418.1 | Direct | net472, net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | AWSSDK.Core | 3.7.100.14 | Transitive | net472, netcoreapp3.1 | ABPermissionsJSONManager.csproj | http://aws.amazon.com/apache2.0/ | URL only; manual review required |
 | AWSSDK.SecurityToken | 3.7.100.14 | Transitive | net472, netcoreapp3.1 | ABPermissionsJSONManager.csproj | http://aws.amazon.com/apache2.0/ | URL only; manual review required |
 | Azure.Core | 1.38.0 | Transitive | net8.0-windows7.0 | ABPermissionsJSONManager.csproj | MIT | NuGet expression; verify package terms |
@@ -98,7 +98,7 @@ Projects scanned: 2. Package/version entries: 155.
 | MongoDB.Driver | 2.30.0 | Transitive | net472, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Apache-2.0 | NuGet expression; verify package terms |
 | MongoDB.Driver | 3.12.0 | Transitive | net8.0-windows7.0 | ABPermissionsJSONManager.csproj | Apache-2.0 | NuGet expression; verify package terms |
 | MongoDB.Libmongocrypt | 1.12.0 | Transitive | net472, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: License.txt | License file found in NuGet cache; not copied |
-| Newtonsoft.Json | 13.0.3 | Direct, Transitive | net472, net8.0, net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSON.csproj, ABPermissionsJSONManager.csproj | MIT | NuGet expression; verify package terms |
+| Newtonsoft.Json | 13.0.4 | Direct, Transitive | net472, net8.0, net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSON.csproj, ABPermissionsJSONManager.csproj | MIT | NuGet expression; verify package terms |
 | runtime.native.System.Data.SqlClient.sni | 4.7.0 | Transitive | net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSONManager.csproj | MIT | NuGet expression; verify package terms |
 | runtime.win-arm64.runtime.native.System.Data.SqlClient.sni | 4.4.0 | Transitive | net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Not found in local NuGet metadata | Manual review required |
 | runtime.win-x64.runtime.native.System.Data.SqlClient.sni | 4.4.0 | Transitive | net8.0-windows7.0, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Not found in local NuGet metadata | Manual review required |
