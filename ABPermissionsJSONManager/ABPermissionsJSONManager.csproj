@@ -63,9 +63,9 @@
     <TransformXml Source="App.config" Destination="$(IntermediateOutputPath)$(TargetFileName).config" Transform="App.$(Configuration).config" />
   </Target>
   <ItemGroup>
-    <PackageReference Include="AvioBrain.UIGHF" Version="1.3.32418.1" />
-    <PackageReference Include="AvioBrain.UserLoginFaker" Version="1.3.32418.1" />
-    <PackageReference Include="AvioBrain.UtilsData" Version="1.1.32418.1" />
+    <PackageReference Include="AvioBrain.UIGHF" Version="1.3.32420.1" />
+    <PackageReference Include="AvioBrain.UserLoginFaker" Version="1.3.32420.1" />
+    <PackageReference Include="AvioBrain.UtilsData" Version="1.1.32420.1" />
     <PackageReference Include="DG.AdvancedDataGridView" Version="1.2.32219.20" />
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net472'">
