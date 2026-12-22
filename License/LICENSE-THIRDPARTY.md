@@ -20,10 +20,10 @@ Projects scanned: 2. Package/version entries: 155.
 | AvioBrain.PermissionsClient | 1.3.32419.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | AvioBrain.SettingsClient | 1.2.32419.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | AvioBrain.UIGHF | 1.3.32420.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UserLoginFaker | 1.3.32420.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UserLoginInterface | 1.3.32420.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UtilsCrypto | 1.1.32420.1 | Direct, Transitive | net472, net8.0, net8.0-windows, netcoreapp3.1 | ABPermissionsJSON.csproj, ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UtilsData | 1.1.32420.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UserLoginFaker | 1.3.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UserLoginInterface | 1.3.32421.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UtilsCrypto | 1.1.32421.1 | Direct, Transitive | net472, net8.0, net8.0-windows, netcoreapp3.1 | ABPermissionsJSON.csproj, ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UtilsData | 1.1.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | AWSSDK.Core | 3.7.100.14 | Transitive | net472, netcoreapp3.1 | ABPermissionsJSONManager.csproj | http://aws.amazon.com/apache2.0/ | URL only; manual review required |
 | AWSSDK.SecurityToken | 3.7.100.14 | Transitive | net472, netcoreapp3.1 | ABPermissionsJSONManager.csproj | http://aws.amazon.com/apache2.0/ | URL only; manual review required |
 | Azure.Core | 1.38.0 | Transitive | net8.0-windows | ABPermissionsJSONManager.csproj | MIT | NuGet expression; verify package terms |
