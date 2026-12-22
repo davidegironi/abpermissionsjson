@@ -46,7 +46,7 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="AvioBrain.UtilsCrypto" Version="1.1.32421.1" />
+    <PackageReference Include="AvioBrain.UtilsCrypto" Version="1.1.32422.1" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
   </ItemGroup>
 </Project>
