@@ -9,21 +9,21 @@ Projects scanned: 2. Package/version entries: 155.
 
 | Package | Version | Dependency type | Target framework(s) | Project(s) | NuGet license metadata | Review status |
 | --- | --- | --- | --- | --- | --- | --- |
-| AvioBrain.DataConcurrencyHelper | 1.2.32420.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.DataLoggedModel | 1.2.32420.2 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.DataModel | 1.2.32420.2 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.License | 1.2.32420.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.LoggerEvents | 1.2.32420.3 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.LoggerSQL | 1.2.32420.3 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.LoggerSQLEntity | 1.2.32420.3 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.LoggerSQLEntityUI | 1.2.32420.3 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.PermissionsClient | 1.3.32420.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.SettingsClient | 1.2.32420.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UIGHF | 1.3.32421.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UserLoginFaker | 1.3.32422.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UserLoginInterface | 1.3.32422.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UtilsCrypto | 1.1.32422.1 | Direct, Transitive | net472, net8.0, net8.0-windows, netcoreapp3.1 | ABPermissionsJSON.csproj, ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
-| AvioBrain.UtilsData | 1.1.32422.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.DataConcurrencyHelper | 1.2.32421.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.DataLoggedModel | 1.2.32421.2 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.DataModel | 1.2.32421.2 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.License | 1.2.32421.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.LoggerEvents | 1.2.32421.3 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.LoggerSQL | 1.2.32421.3 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.LoggerSQLEntity | 1.2.32421.3 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.LoggerSQLEntityUI | 1.2.32421.3 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.PermissionsClient | 1.3.32421.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.SettingsClient | 1.2.32421.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UIGHF | 1.3.32422.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UserLoginFaker | 1.3.32423.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UserLoginInterface | 1.3.32423.1 | Transitive | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UtilsCrypto | 1.1.32423.1 | Direct, Transitive | net472, net8.0, net8.0-windows, netcoreapp3.1 | ABPermissionsJSON.csproj, ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.UtilsData | 1.1.32423.1 | Direct | net472, net8.0-windows, netcoreapp3.1 | ABPermissionsJSONManager.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | AWSSDK.Core | 3.7.100.14 | Transitive | net472, netcoreapp3.1 | ABPermissionsJSONManager.csproj | http://aws.amazon.com/apache2.0/ | URL only; manual review required |
 | AWSSDK.SecurityToken | 3.7.100.14 | Transitive | net472, netcoreapp3.1 | ABPermissionsJSONManager.csproj | http://aws.amazon.com/apache2.0/ | URL only; manual review required |
 | Azure.Core | 1.38.0 | Transitive | net8.0-windows | ABPermissionsJSONManager.csproj | MIT | NuGet expression; verify package terms |
